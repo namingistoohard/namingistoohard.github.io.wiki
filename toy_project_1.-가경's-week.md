@@ -72,5 +72,6 @@
 - 검색이 쉬워야 할것!! (color-picker를 띄워줌, 본문검색)
 
 * UI 예상안
+
 ![image](https://user-images.githubusercontent.com/33515577/72316847-cb4fda80-36da-11ea-912c-522a0ab0205f.png)
 ![image](https://user-images.githubusercontent.com/33515577/72316869-d7d43300-36da-11ea-8f20-8fc46207854c.png)
