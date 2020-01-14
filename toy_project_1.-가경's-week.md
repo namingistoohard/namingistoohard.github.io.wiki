@@ -77,6 +77,7 @@
 ![image](https://user-images.githubusercontent.com/33515577/72316869-d7d43300-36da-11ea-8f20-8fc46207854c.png)
 
 * 할 일
+  * 이름 정하고 새 레포 파기
   * 디자인: figma 공동작업?
   * 개발: 
     * 모바일:
