@@ -75,3 +75,13 @@
 
 ![image](https://user-images.githubusercontent.com/33515577/72316847-cb4fda80-36da-11ea-912c-522a0ab0205f.png)
 ![image](https://user-images.githubusercontent.com/33515577/72316869-d7d43300-36da-11ea-8f20-8fc46207854c.png)
+
+* 할 일
+  * 디자인: figma 공동작업?
+  * 개발: 
+    * 모바일:
+      * 메인! flutter로 개발
+    * 웹 프론트엔드:
+      * 웹으로도 서비스할 수 있으면 좋을 것 같다.  
+    * api 서버: 
+      * 모바일만 할 경우에는 필요 없을 수도 있음. 
